@@ -1,0 +1,25 @@
+[INFO] [launch]: All log files can be found below /home/sssdan/.ros/log/2026-12-21-18-40-58-685564-DESKTOP-IRVUJS8-1862
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [1880]
+[INFO] [robot_state_publisher-2]: process started with pid [1881]
+[INFO] [create-3]: process started with pid [1882]
+[INFO] [parameter_bridge-4]: process started with pid [1883]
+[INFO] [motion_controller-5]: process started with pid [1884]
+[robot_state_publisher-2] [WARN] [1797867658.979009670] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-2] [INFO] [1797867658.979158122] [robot_state_publisher]: Robot initialized
+[create-3] [INFO] [1797867658.983687568] [ros_gz_sim]: Requesting list of world names.
+[create-3] [INFO] [1797867659.419870071] [ros_gz_sim]: Entity creation successful.
+[motion_controller-5] [INFO] [1797867659.425756579] [motion_controller]: motion_controller ready
+[INFO] [create-3]: process has finished cleanly [pid 1882]
+[parameter_bridge-4] [INFO] [1797867660.004402406] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797867660.006957923] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797867660.009341913] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797867660.014009095] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797867660.020298346] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797867660.023657217] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="ros2_book_bot"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[parameter_bridge-4] [INFO] [1797867661.585665013] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[ERROR] [gazebo-1]: process has died [pid 1880, exit code -9, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -r -s /home/sssdan/ros2_ws_p4/install/ros2_book_sim/share/ros2_book_sim/worlds/lesson.sdf --force-version 8'].
+[ERROR] [parameter_bridge-4]: process has died [pid 1883, exit code -9, cmd '/opt/ros/jazzy/lib/ros_gz_bridge/parameter_bridge --ros-args --params-file /tmp/launch_params_gvu37iaq'].
+[ERROR] [motion_controller-5]: process has died [pid 1884, exit code -9, cmd '/home/sssdan/ros2_ws_p4/install/ros2_book_robot/lib/ros2_book_robot/motion_controller --ros-args -r __node:=motion_controller --params-file /home/sssdan/ros2_ws_p4/install/ros2_book_robot/share/ros2_book_robot/config/controller.yaml --params-file /tmp/launch_params_h9mq45g4'].
+[ERROR] [robot_state_publisher-2]: process has died [pid 1881, exit code -9, cmd '/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args --params-file /tmp/launch_params_3cc_qq3z'].

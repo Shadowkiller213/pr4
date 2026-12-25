@@ -1,0 +1,21 @@
+[INFO] [launch]: All log files can be found below /home/sssdan/.ros/log/2026-12-21-18-44-32-109364-DESKTOP-IRVUJS8-4064
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [4082]
+[INFO] [robot_state_publisher-2]: process started with pid [4083]
+[INFO] [create-3]: process started with pid [4084]
+[INFO] [parameter_bridge-4]: process started with pid [4086]
+[INFO] [motion_controller-5]: process started with pid [4087]
+[robot_state_publisher-2] [WARN] [1797867872.352903544] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-2] [INFO] [1797867872.353009086] [robot_state_publisher]: Robot initialized
+[create-3] [INFO] [1797867872.360749162] [ros_gz_sim]: Requesting list of world names.
+[motion_controller-5] [INFO] [1797867872.726959526] [motion_controller]: motion_controller ready
+[create-3] [INFO] [1797867872.775636901] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-3]: process has finished cleanly [pid 4084]
+[parameter_bridge-4] [INFO] [1797867872.562068448] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797867872.563686765] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797867872.566442024] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797867872.569546625] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797867872.573513196] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797867872.579018552] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="ros2_book_bot"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[parameter_bridge-4] [INFO] [1797867878.231486205] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)

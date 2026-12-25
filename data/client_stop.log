@@ -1,0 +1,32 @@
+[INFO] [1797867868.188694288] [drive_distance_client]: Sending goal: distance_m=0.50, speed_mps=0.05
+[INFO] [1797867868.191580881] [drive_distance_client]: Goal ACCEPTED by server
+[INFO] [1797867868.193276648] [drive_distance_client]: Feedback: travelled_m=0.000, remaining_m=0.500
+[INFO] [1797867868.257841600] [drive_distance_client]: Feedback: travelled_m=0.001, remaining_m=0.499
+[INFO] [1797867868.296274542] [drive_distance_client]: Feedback: travelled_m=0.004, remaining_m=0.496
+[INFO] [1797867868.344643607] [drive_distance_client]: Feedback: travelled_m=0.006, remaining_m=0.494
+[INFO] [1797867868.406503581] [drive_distance_client]: Feedback: travelled_m=0.009, remaining_m=0.491
+[INFO] [1797867868.456173782] [drive_distance_client]: Feedback: travelled_m=0.011, remaining_m=0.489
+[INFO] [1797867868.491551928] [drive_distance_client]: Feedback: travelled_m=0.011, remaining_m=0.489
+[INFO] [1797867868.547207299] [drive_distance_client]: Feedback: travelled_m=0.016, remaining_m=0.484
+[INFO] [1797867868.600555437] [drive_distance_client]: Feedback: travelled_m=0.019, remaining_m=0.481
+[INFO] [1797867868.642571117] [drive_distance_client]: Feedback: travelled_m=0.019, remaining_m=0.481
+[INFO] [1797867868.704514213] [drive_distance_client]: Feedback: travelled_m=0.024, remaining_m=0.476
+[INFO] [1797867868.745013879] [drive_distance_client]: Feedback: travelled_m=0.026, remaining_m=0.474
+[INFO] [1797867868.792171144] [drive_distance_client]: Feedback: travelled_m=0.026, remaining_m=0.474
+[INFO] [1797867868.854161797] [drive_distance_client]: Feedback: travelled_m=0.031, remaining_m=0.469
+[INFO] [1797867868.895708745] [drive_distance_client]: Feedback: travelled_m=0.034, remaining_m=0.466
+[INFO] [1797867868.948098754] [drive_distance_client]: Feedback: travelled_m=0.036, remaining_m=0.464
+[INFO] [1797867868.999084293] [drive_distance_client]: Feedback: travelled_m=0.039, remaining_m=0.461
+[INFO] [1797867869.050465157] [drive_distance_client]: Feedback: travelled_m=0.041, remaining_m=0.459
+[INFO] [1797867869.093302550] [drive_distance_client]: Feedback: travelled_m=0.041, remaining_m=0.459
+[INFO] [1797867869.152245187] [drive_distance_client]: Feedback: travelled_m=0.046, remaining_m=0.454
+[INFO] [1797867869.197358731] [drive_distance_client]: Feedback: travelled_m=0.049, remaining_m=0.451
+[INFO] [1797867869.252425435] [drive_distance_client]: Feedback: travelled_m=0.051, remaining_m=0.449
+[INFO] [1797867869.302096030] [drive_distance_client]: Feedback: travelled_m=0.054, remaining_m=0.446
+[INFO] [1797867869.352061041] [drive_distance_client]: Feedback: travelled_m=0.056, remaining_m=0.444
+[INFO] [1797867869.398522723] [drive_distance_client]: Feedback: travelled_m=0.059, remaining_m=0.441
+[INFO] [1797867869.442474160] [drive_distance_client]: Feedback: travelled_m=0.059, remaining_m=0.441
+[INFO] [1797867869.493209194] [drive_distance_client]: Feedback: travelled_m=0.061, remaining_m=0.439
+[INFO] [1797867869.555069427] [drive_distance_client]: Feedback: travelled_m=0.066, remaining_m=0.434
+[INFO] [1797867869.601015323] [drive_distance_client]: Feedback: travelled_m=0.069, remaining_m=0.431
+[INFO] [1797867869.647991718] [drive_distance_client]: Result: status=6 success=False travelled_m=0.069 message="Stopped via /stop"

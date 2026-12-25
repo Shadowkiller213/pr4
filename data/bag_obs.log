@@ -1,0 +1,13 @@
+[WARN] [ros2bag]: Positional "topics" argument deprecated. Please use optional "--topics" argument instead.
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797867730.409563810] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797867730.409591581] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1797867730.416227945] [rosbag2_recorder]: Starting recording to '/home/sssdan/ros2_ws_p4/data/practical_04/obstacle_01'
+[INFO] [1797867730.418507473] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797867730.418562166] [rosbag2_recorder]: Recording...
+[INFO] [1797867730.418557472] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1797867730.507812186] [rosbag2_recorder]: Subscribed to topic '/cmd_vel'
+[INFO] [1797867730.511361787] [rosbag2_recorder]: Subscribed to topic '/clock'
+[INFO] [1797867730.517419717] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1797867730.520668515] [rosbag2_recorder]: Subscribed to topic '/scan'
+[INFO] [1797867730.520704995] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1797867730.520708176] [rosbag2_recorder]: Topics discovery stopped.

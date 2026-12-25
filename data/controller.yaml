@@ -1,0 +1,14 @@
+/motion_controller:
+  ros__parameters:
+    control_mode: auto
+    front_half_angle_rad: 0.35
+    goal_tolerance_m: 0.02
+    manual_timeout_s: 0.5
+    max_angular_rps: 0.5
+    max_goal_distance_m: 2.0
+    max_linear_mps: 0.15
+    sensor_timeout_s: 1.5
+    start_type_description_service: true
+    stop_distance_m: 0.35
+    use_sim_time: true
+

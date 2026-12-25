@@ -1,0 +1,7 @@
+Date: 2026-12-21T18:40:10+03:00
+OS: Ubuntu 24.04.5 LTS
+ROS_DISTRO: jazzy
+ROS_DOMAIN_ID: 44
+GZ_PARTITION: pr4
+Gazebo: 8.15.0
+Python: Python 3.12.3

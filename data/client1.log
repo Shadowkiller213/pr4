@@ -1,0 +1,3 @@
+[INFO] [1797867857.740988100] [drive_distance_client]: Sending goal: distance_m=0.50, speed_mps=0.05
+[WARN] [1797867857.750528596] [drive_distance_client]: Goal REJECTED by server
+[ros2run]: Process exited with failure 3
